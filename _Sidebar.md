@@ -1,5 +1,5 @@
-### [Home](/T99/typit/wiki-core/wiki)
-### [The Basics](/T99/typit/wiki-core/wiki/The-Basics)
+### [Home](/T99/typit/wiki)
+### [The Basics](/T99/typit/wiki/The-Basics)
 ---
 ### Reference Docs
 <details>
