@@ -19,7 +19,7 @@ TODO
 
 #### `Type`
 
-An abstract implementation of the JSDSL [`Iterable`](https://github.com/jsdsl/iterator/wiki/Iterable#iterable) interface.
+An interface for all Typit types.
 
 **Type Parameters**:
  - **E** The compile-time type of the given `Type` instance.
