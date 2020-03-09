@@ -90,10 +90,10 @@ StandardType.STRING.checkConformity("09182734");      // true
 Non-string values do not:
 
 ```typescript
-StandardType.BOOLEAN.checkConformity(41210);                      // false
-StandardType.BOOLEAN.checkConformity(false);                      // false
-StandardType.BOOLEAN.checkConformity([ 1, 2, 3, 'a', 'b', 'c' ]); // false
-StandardType.BOOLEAN.checkConformity({ key: "bar" });             // false
+StandardType.STRING.checkConformity(41210);                      // false
+StandardType.STRING.checkConformity(false);                      // false
+StandardType.STRING.checkConformity([ 1, 2, 3, 'a', 'b', 'c' ]); // false
+StandardType.STRING.checkConformity({ key: "bar" });             // false
 ```
 
 ---
