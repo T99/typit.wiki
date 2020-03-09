@@ -43,7 +43,7 @@ StandardType.NUMBER.checkConformity(true);        // false
 StandardType.NUMBER.checkConformity({ key: 42 }); // false
 ```
 
-Note that the `NaN` ('not a number') value is _technically actually a number_:
+Note that the `NaN` ('not a number') value is _technically actually a numeric value_:
 
 ```typescript
 StandardType.NUMBER.checkConformity(NaN); // true
