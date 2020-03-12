@@ -1,5 +1,6 @@
 ### [Home](/T99/typit/wiki)
 ### [The Basics](/T99/typit/wiki/The-Basics)
+### [The Types](/T99/typit/wiki/The-Types)
 ---
 ### Reference Docs
 <details>
